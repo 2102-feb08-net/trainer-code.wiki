@@ -11,14 +11,18 @@ Feb 8 2021 Arlington .NET / Nick Escalona
 * input validation
 * exception handling
 * persistent data; no prices, customers, order history, etc. hardcoded in C#
-* deserialize data from disk
-* serialize data to disk
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
 * (optional: asynchronous network & file I/O)
+* (optional: logging of exceptions, EF SQL commands, and other events to a file) [new]
+* (optional: deserialize data from disk) [now optional]
+* (optional: serialize data to disk) [now optional]
 
 ## design
+* use EF Core (database-first approach) [new]
+* use an Azure SQL DB in third normal form [new]
+* include a `.sql` script that can create the database schema and initial data [new]
 * don't use public fields
 * define and use at least one interface
 
@@ -53,6 +57,12 @@ Feb 8 2021 Arlington .NET / Nick Escalona
 * interactive console application
 * has only display- and input-related code
 * low-priority component, will be replaced when we move to project 1
+
+### data access [new]
+* class library
+* separate project for data access code using EF Core
+* contains data access logic but no business logic
+* use repository pattern for separation of concerns
 
 ### test
 * at least 10 test methods

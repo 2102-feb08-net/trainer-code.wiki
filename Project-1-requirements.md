@@ -59,7 +59,7 @@ Feb 8 2021 Arlington .NET / Nick Escalona
 * use dependency injection with controllers, repositories, the context, and other services [new]
 * has only display- and input-related code
 
-### data access [new]
+### data access
 * class library
 * separate project for data access code using EF Core
 * contains data access logic but no business logic

@@ -51,13 +51,13 @@ Feb 8 2021 Arlington .NET / Nick Escalona
 
 #### product (etc.)
 
-### web api
-* ASP.NET Core web API [new]
-* serve static HTML, CSS, JS, image, etc. files [new]
+### web api [new]
+* ASP.NET Core web API
+* serve static HTML, CSS, JS, image, etc. files
   * communicate with the server and manage the page via JS
-* receive and respond to AJAX requests [new]
-* use dependency injection with controllers, repositories, the context, and other services [new]
-* has only display- and input-related code
+* receive and respond to AJAX requests
+* use dependency injection with controllers, repositories, the context, and other services
+* has only HTTP-related code
 
 ### data access
 * class library
